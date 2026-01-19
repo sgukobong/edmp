@@ -1,0 +1,8 @@
+{
+  "name": "EDMP",
+  "description": "Integrated national digital solution for Nigeria's educational data management, mapping, and monitoring across all 36 states and the FCT.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
