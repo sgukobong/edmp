@@ -68,4 +68,4 @@ The system uses a hierarchical data structure starting from the **Zone** level d
 - **Biometric Verification**: Ensures the physical presence of students/teachers during registration.
 
 ---
-*Developed by Asterverse ISAS for the North Central Nigeria Education Initiative.*
+*Developed by Asterverse ISAS for the Federal Republic of Nigeria.*
